@@ -18,14 +18,34 @@
   padding: 15px;
   border-radius: 10px;margin-bottom: 20px;
     }
+    a {
+  color: darkgreen;
+  font-weight: bold;
+}
+a:hover {
+  color: red;
+}
+    .menu {
+  background-color: darkgreen;
+  padding: 10px;
+  text-align: center;
+}
+.menu a {
+  color: white;
+  margin: 0 10px;
+}
   </style>
 </head>
 <body style="background-color: lightyellow;">
   <h1 style="color: blue;text-align: center;">Welcome to My Grand Digital World</h1>
+  <div class="menu">
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  </div>
 
  <hr> <h2>My Identity</h2>
-  <p>Display Name: B_V_P</p><div class="card">
-  <h2>About Me</h2>
+  <p>Display Name: B_V_P</p><div class="card" id="about">
+    <h2>About Me</h2>
   <p>I am a <b>technology</b> learner.</p>
   </div>
 
@@ -36,12 +56,14 @@
   Learning AI, Coding and Networking.</p>
   </div>
 
-  <div class="card"><h2>My Skills</h2>
+  <div class="card" id="skills">
+  <h2>My Skills</h2>
   <ul>
     <li>HTML - Learning</li>
     <li>Networking - Learning</li>
     <li>AI Tools - Learning</li>
-  </ul></div>
+  </ul>
+  </div>
 
   <h2 class="special">My Future Goal</h2>
   <p style="font-size: 22px;">Become a skilled technology professional.</p>
